@@ -1,0 +1,1 @@
+thresh(1,andor(l:1,1,andor(nnnn:1,1,1)),andor(l:0,andor(l:1,1,0),andor(nnn:1,1,1)),andor(l:0,andor(l:1,1,0),andor(nnnnn:1,1,1)),andor(l:0,andor(l:1,1,0),andor(nnn:1,1,1)),andor(0,andor(l:1,1,0),andor(1,1,1)),andor(l:1,andor(0,1,1),andor(jnnn:1,1,1)),andor(0,andor(l:1,1,0),andor(nnnn:1,1,1)),andor(l:0,andor(1,1,0),andor(nnnnn:1,1,1)),andor(0,andor(l:1,1,0),andor(1,1,1))))
